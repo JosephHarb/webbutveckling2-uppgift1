@@ -1,0 +1,67 @@
+
+h1{/* dekorerar så att allt är centrerat både horizontell och vertikalt*/
+    display: flex;              
+    justify-content: center;   
+    align-items: center;              
+}
+
+p{ /* dekorerar så att innehåll är centrerat både horizontell och vertikalt*/
+    display: flex;              
+    justify-content: center;   
+    align-items: center;               
+}
+
+form{/* dekorerar så att innehåll är centrerat både horizontell och vertikalt*/
+    display: flex;              
+    justify-content: center;    
+    align-items: center;        
+    margin: 20px;  
+}
+
+footer{ /*dekorerar och positionerar min footer*/
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        background-color: #333;
+        color: white;
+        text-align: center;
+        padding: 10px;
+        font-size: 16px;
+    }
+
+    .content {
+        text-align: center; /* centrerar innehållet i div */
+    }
+
+  /* för själva boxen menyn är i, backgrundfärgen */
+  nav {
+    background-color: #333;
+}
+
+
+nav ul {
+    list-style-type: none; /* tar bort bulletpoint */
+    text-align: center; /* centrerar lista*/
+    margin: 0;
+    padding: 0;
+}
+
+/*  ser till att listan är i linje */
+nav ul li {
+    display: inline-block;
+}
+
+/* designar utseende på länkarna i listan */
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    display: block;
+    text-align: center;
+}
+
+/* Hover effekten */
+nav ul li a:hover {
+    background-color: #575757;
+}

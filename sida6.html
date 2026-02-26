@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Mata in informationen och skicka med GET</h1>
+    <nav>
+        <ul><!-- Det här är en lista med alla länkar till sidorna-->
+            <li><a href="/sida1.php">PHP Namn</a></li>
+            <li><a href="/sida2.php">Bondgårdsdjur</a></li>
+            <li><a href="/sida3.php">Sökmotor</a></li>
+            <li><a href="/sida4.php">Matte</a></li>
+            <li><a href="/sida5.php">Server</a></li>
+            <li><a href="/sida6.php">Post & GET</a></li>
+        </ul>
+        </nav>
+
+    <form action="sida6.php" method="get">  <!-- Det här är ett formulär som använder GET metoden-->
+        <label >Namn</label>
+        <input type="text" name="namn">
+        <label >Telefonnummer</label>
+        <input type="number" name="number">
+        <input type="submit" value="Skicka">
+    </form>
+<br>
+<br>
+<br>
+
+<h1>Mata in informationen och skicka med POST</h1> <!-- Det här är ett formulär som använder POST metoden-->
+    <form action="sida6.php" method="post">
+        <label >Namn</label>
+        <input type="text" name="namnP">
+        <label >Telefonnummer</label>
+        <input type="number" name="numberP">
+        <input type="submit" value="Skicka">
+    </form>
+    <footer>
+        Luleå tekniska universitet | Webbutveckling II - Skriptspråk och databaser | harjos-0 | 2025
+        </footer> 
+    
+</body>
+</html>
